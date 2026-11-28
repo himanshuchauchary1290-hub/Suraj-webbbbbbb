@@ -1,0 +1,3 @@
+[build]
+  command = "unzip -oq pitara-part3-final.zip package.json tools/build.js index.html 'css/*' 'js/*' 'locales/*' && SITE_URL=\"$URL\" npm run build"
+  publish = "dist"
